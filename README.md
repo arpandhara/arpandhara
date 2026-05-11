@@ -48,10 +48,48 @@ A passionate and versatile **Full-Stack Developer** with a strong foundation in 
 
 <br/>
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=arpandhara&theme=dark&hide_border=false&include_all_commits=false&count_private=false&show_icons=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=arpandhara&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=arpandhara&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<div align="center">
+  
+  <!-- Stats Row -->
+  <img src="https://github-readme-stats.vercel.app/api?username=arpandhara&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true&border_radius=15&bg_color=0D1117" width="48%" alt="GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=arpandhara&theme=tokyonight&hide_border=true&border_radius=15&background=0D1117" width="48%" alt="GitHub Streak" />
+  
+  <br/><br/>
+  
+  <!-- Top Languages -->
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arpandhara&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact&border_radius=15&bg_color=0D1117&langs_count=10" width="60%" alt="Top Languages" />
+  
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=arpandhara&icon=0&color=0)](https://visitcount.itsvg.in)
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+  
+  <img src="https://github-profile-trophy.vercel.app/?username=arpandhara&theme=tokyonight&no-frame=true&no-bg=true&margin-w=15&margin-h=15&column=7" width="100%" alt="GitHub Trophies" />
+  
+</div>
+
+---
+
+## 📈 Contribution Graph
+
+<div align="center">
+  
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=arpandhara&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=36BCF7&line=36BCF7&point=FFFFFF" width="100%" alt="Contribution Graph" />
+  
+</div>
+
+---
+
+<div align="center">
+  
+  <!-- Snake Animation -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg">
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg">
+  </picture>
+  
+</div>
